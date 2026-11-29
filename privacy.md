@@ -1,6 +1,6 @@
 # Fitreya privacy policy
 
-_Last updated: 24 November 2026_
+_Last updated: 29 November 2026_
 
 Fitreya is a food, workout and health-records tracker for iPhone and Android, free on the App Store and Google
 Play. **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
@@ -34,9 +34,9 @@ else. Only these leave your phone, and each is described in the sections below:
   developer's computer, where they are kept to fix problems and are read with the help of an AI assistant
   (Anthropic's Claude), and they may get an automatic reply; ask that address to have yours deleted.
 - **"Open in Maps"** (iPhone), only when you tap it: that one location opens in Apple Maps or Google Maps.
-- **A race's results page** (iPhone), only when you tap "Results" on a race's page: the link you typed for that race opens
-  in a browser inside Fitreya, and that site then sees your phone as any browser would (your IP address, the page you
-  asked for). Fitreya itself makes no request to any results site and fetches nothing from one: every figure of a race
+- **A race's results page**, only when you tap "Results" on a race's page: the link you typed for that race opens in a
+  browser inside Fitreya (on the iPhone Apple's in-app Safari view; on Android your phone's browser drawn inside Fitreya, a
+  Custom Tab), and that site then sees your phone as any browser would (your IP address, the page you asked for). Fitreya itself makes no request to any results site and fetches nothing from one: every figure of a race
   (its name, date, place, your official time and positions, the link) is typed by you; the timing company's name is
   worked out on your phone from the link.
 - **Downloading the on-device AI model** (Android), only if you tap Download: Google's AICore service downloads it.
@@ -65,7 +65,8 @@ below.
 | Dictated recipes | Speech is turned into text on the iPhone (Apple's on-device dictation model; iOS downloads the model once); no audio is recorded or kept |
 | A note you type for a share card (how it felt, where, the weather) | In the app's storage on your iPhone, with that workout or day; a workout's is deleted with the workout, a day's stays on this phone for 90 days, or until you clear it that day or delete the app; never written to Apple Health, never given to the on-device AI |
 | A tennis workout's court positions from its Apple Health route | In the app's storage on your iPhone, with the session, until the session is deleted |
-| Races you mark or add (the name, date and place, your official time and positions, the results link, a note; the timing company's name, worked out on your phone from the link), since 1.4 | In the app's storage on your iPhone, typed by you; with the key of the workout you marked, when you marked one. Nothing is copied into a race from Strava, and no new permission or account is asked for. A race stays when the workout it was marked on leaves the phone (its page then shows the official result alone; a race marked on a Strava activity loses its link to it after Strava's 7 days or at Disconnect), until you delete the race |
+| Races you mark or add (the name, date and place, your official time and positions, the results link, a note; the timing company's name, worked out on your phone from the link), on the iPhone since 1.4, on Android since 1.5 | In the app's storage on your phone, typed by you; with the key of the workout you marked, when you marked one. Nothing is copied into a race from Strava, and no new permission or account is asked for. A race stays when the workout it was marked on leaves the phone (its page then shows the official result alone; a race marked on a Strava activity loses its link to it after Strava's 7 days or at Disconnect), until you delete the race |
+| Breath meditation sessions (since 1.5): the start, the minutes played (pauses left out) and the note "Breath meditation" | Written to Apple Health as mindful minutes, or to Health Connect as a mindfulness session, through the Health access you have already given, only when a session ends after at least a minute of playing time; Fitreya keeps no record of its own. The length you chose is remembered on your phone. The voice is computer-generated audio bundled inside the app: nothing is generated, recorded or fetched while you use it, and the microphone is not used |
 
 The developer can't see any of this. It isn't uploaded anywhere by Fitreya. Your lab results, and the reports
 they were read from, are kept on your phone; Fitreya never sends them to the developer or anyone else. A result
@@ -78,8 +79,8 @@ backups are controlled by you and Apple.
 
 With your permission, Fitreya reads workouts (with their routes, laps and segments, and the running form,
 power and cadence an Apple Watch records), steps, flights climbed, heart rate, active energy, blood pressure and blood
-glucose from Apple Health. It writes the energy, protein, carbs, fat and fibre of meals you log, and the blood
-pressure, pulse and glucose readings you enter. You can change or turn off these permissions at any time in
+glucose from Apple Health. It writes the energy, protein, carbs, fat and fibre of meals you log, the blood
+pressure, pulse and glucose readings you enter, and (since 1.5) a Breath meditation session as mindful minutes. You can change or turn off these permissions at any time in
 Settings › Apps › Health › Data Access & Devices › Fitreya, or from your profile in the Health app. Use
 Change Access to choose what Fitreya can read and write, or Turn Off All to stop it entirely. Health data is
 never used for advertising or shared with anyone.
@@ -154,8 +155,9 @@ Fitreya contacts only these services, and only when you use the feature:
   (Strava's API Policy §6.5). See [Strava's privacy policy](https://www.strava.com/legal/privacy).
 - **Apple Maps or Google Maps**, only when you tap "Open in Maps": that one location opens in the app or
   website you pick, under its own privacy policy.
-- **A race's results site**, only when you tap "Results" on a race's page (since 1.4): the http or https link you typed
-  opens in a browser inside Fitreya (Apple's in-app Safari view), under that site's own privacy policy; it sees your
+- **A race's results site**, only when you tap "Results" on a race's page (the iPhone since 1.4, Android since 1.5): the http
+  or https link you typed opens in a browser inside Fitreya (on the iPhone Apple's in-app Safari view; on Android your phone's
+  browser as a Custom Tab), under that site's own privacy policy; it sees your
   phone as any browser would. Fitreya sends it nothing but the page request your tap makes and reads nothing back; it
   never looks up a race or a result on its own.
 
@@ -272,6 +274,9 @@ the feature:
   deletes everything from Strava on this phone at once and confirms it on screen with the date. Strava may collect
   usage data about how Fitreya uses its API (Strava's API Policy §6.5).
 - **OpenFreeMap**, for maps, as above.
+- **A race's results site** (since 1.5), only when you tap "Results" on a race's page: the http or https link you typed opens
+  in your phone's browser drawn inside Fitreya (a Custom Tab), as in the iPhone section above; that site sees your phone as any
+  browser would, and Fitreya itself sends it nothing but the page request your tap makes and reads nothing back.
 
 **Send feedback** opens your own email app with Fitreya's address filled in; nothing is sent unless you send
 that email yourself, and then it is an ordinary email. Like every email to that address, it is kept on the
