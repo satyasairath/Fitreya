@@ -1,6 +1,6 @@
 # Fitreya privacy policy
 
-_Last updated: 29 November 2026_
+_Last updated: 30 November 2026_
 
 Fitreya is a food, workout and health-records tracker for iPhone and Android, free on the App Store and Google
 Play. **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
@@ -65,7 +65,10 @@ below.
 | Dictated recipes | Speech is turned into text on the iPhone (Apple's on-device dictation model; iOS downloads the model once); no audio is recorded or kept |
 | A note you type for a share card (how it felt, where, the weather) | In the app's storage on your iPhone, with that workout or day; a workout's is deleted with the workout, a day's stays on this phone for 90 days, or until you clear it that day or delete the app; never written to Apple Health, never given to the on-device AI |
 | A tennis workout's court positions from its Apple Health route | In the app's storage on your iPhone, with the session, until the session is deleted |
-| Races you mark or add (the name, date and place, your official time and positions, the results link, a note; the timing company's name, worked out on your phone from the link), on the iPhone since 1.4, on Android since 1.5 | In the app's storage on your phone, typed by you; with the key of the workout you marked, when you marked one. Nothing is copied into a race from Strava, and no new permission or account is asked for. A race stays when the workout it was marked on leaves the phone (its page then shows the official result alone; a race marked on a Strava activity loses its link to it after Strava's 7 days or at Disconnect), until you delete the race |
+| Races you mark or add (the name, date and place, your official time and positions, how it ended, a target, the results link, a note; the timing company's name, worked out on your phone from the link), on the iPhone since 1.4, on Android since 1.5 | In the app's storage on your phone, typed by you; with the key of the workout you linked or marked, when there is one, and the plan it belongs to, when you linked one. Nothing is copied into a race from Strava, Strava activities are never offered as a race's workout, and no new permission or account is asked for. The link to your phone's own workout stays until you unlink it, delete the race, or the workout leaves the phone (the race then keeps everything else); a link to a Strava activity goes 7 days after it was linked, and at Disconnect. A workout Fitreya suggests for a race is only offered: nothing is linked until you tap it. The races stay until you delete them |
+| Race certificates you scan or import (since 1.6) | Read on your phone (a PDF's text, or the image with on-device text recognition); you check each value before anything is saved, and only the race's details you keep (event, place, date, distance, times, bib, positions, category, the results address printed on it and the timing company named from that address) are stored with the race. The participant's name printed on a certificate is never read into a field or stored as data. The file itself is kept only when you switch on "Keep the certificate", in the app's storage on this phone (not in your phone's backups), and Data & storage › Storage used › "Clear certificates and journal photos" deletes all of them and keeps every race's result. Nothing is sent. A results page shared into Fitreya keeps only its address, never the page's text |
+| A race's journal (since 1.6): how hard it felt, fuel, gear, lessons, and photos you add | The words in the app's storage on your phone, with the race; the photos (chosen in the Photos picker, which gives Fitreya only the photos you pick) saved small in the app's storage on this phone only, not in your phone's backups. Data & storage › Storage used › "Clear certificates and journal photos" deletes the photos and keeps the words. Nothing is sent |
+| A races export (since 1.6): a spreadsheet or a Fitreya backup you make in Races › Export races | Made on your phone and leaves it only through your own share action (the share sheet: the app or place you choose). Never in it: Strava data, a recording's figures, or the kept files unless you switch on "Include files" (a certificate can show your name). It does carry the identifiers of a race's linked workout and plan on this phone (no figures of them), used only when the backup is restored on the same kind of phone. Restoring reads the file on your phone; nothing is sent |
 | Breath meditation sessions (since 1.5): the start, the minutes played (pauses left out) and the note "Breath meditation" | Written to Apple Health as mindful minutes, or to Health Connect as a mindfulness session, through the Health access you have already given, only when a session ends after at least a minute of playing time; Fitreya keeps no record of its own. The length you chose is remembered on your phone. The voice is computer-generated audio bundled inside the app: nothing is generated, recorded or fetched while you use it, and the microphone is not used |
 
 The developer can't see any of this. It isn't uploaded anywhere by Fitreya. Your lab results, and the reports
@@ -102,7 +105,9 @@ photos). A card you save to Photos may sync to iCloud Photos if you have that tu
 (weight, body fat and BMI, blood pressure, glucose and lab values) appear on a card only when you switch them
 on; calories and heart rate are on by default. A card's route map, which can show where the activity started
 (such as your home), is off unless you switch on "Route map" under "Show on the card" on the share screen;
-Fitreya remembers the choice. A card can include workouts and figures that came from Strava (a Strava workout's
+Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, date, distance, official time and pace, how it ended and
+"Official best" when it is one; your bib, ranks, place, category and the recording's figures are on it only when you switch them on for
+that card (they start off every time), and your name never is. A card can include workouts and figures that came from Strava (a Strava workout's
 card, a day card with a Strava workout on it, a figure Strava supplied): the share screen says so when it does,
 nothing is sent by Fitreya, only by you through the share sheet, and such a card carries the "Powered by Strava"
 logo. A tennis card can carry a satellite picture of the court, which shows where you play: it is on unless you
@@ -127,7 +132,9 @@ card is a freshly drawn picture: it carries none of the original photo's locatio
 ## Apple Intelligence
 
 On iPhones that support it, Fitreya uses Apple's **on-device** language model to read typed meal
-descriptions, meal photos and lab report text. This runs on your iPhone; nothing is sent to Apple, the
+descriptions, meal photos, lab report text and, since 1.6, the lines of a race certificate the app's own rules didn't read (to find the
+event's name or the place when they are empty; never the line with your name, and an answer is kept only when it is printed on the
+certificate). This runs on your iPhone; nothing is sent to Apple, the
 developer or anyone else. Nutrition values always come from the food databases in the app, never from the
 model. No data from Strava is ever given to the model. Without Apple Intelligence, the app works the same except
 for these features.
@@ -183,7 +190,10 @@ or activity files you import stay in the app's own storage on your phone. There 
 no accounts and no Fitreya servers. Your lab results and report files stay on your phone; Fitreya never sends them
 to the developer or anyone else. A result leaves the phone only on a share card where you switch it on, or in
 Health Connect for the blood pressure and glucose readings Fitreya writes there. If Android's backup is turned on, the app's data can be included in your
-phone's backup to your Google account, which you and Google control.
+phone's backup to your Google account, which you and Google control; on Android this includes a race certificate or journal photo you keep
+and a lab report's original file (since 1.6 kept only with Data & storage › "Keep original report file" switched on). Races, race
+certificates, a race's journal and the races export work on Android as described in the table above (since 1.6); a backup or a spreadsheet
+leaves the phone only through Android's share sheet, by your choice.
 
 ### Health Connect
 
@@ -226,8 +236,8 @@ your IP address, as with any web request. Your route and other data are not sent
 
 ### Photos, scanners and on-device AI (Google ML Kit)
 
-Reading text from photos (nutrition labels, recipes, lab reports), the document scanner, the barcode scanner and,
-on phones that have Gemini Nano, reading a typed meal, all run on your phone: the photos, the text and the results
+Reading text from photos (nutrition labels, recipes, lab reports, race certificates since 1.6), the document scanner, the barcode
+scanner and, on phones that have Gemini Nano, reading a typed meal or a certificate's event name, all run on your phone: the photos, the text and the results
 stay on the phone. The camera is used through your phone's camera app or Google's document scanner, and photos
 through Android's photo picker, which gives Fitreya only the photos you choose.
 
@@ -245,7 +255,9 @@ Share cards are pictures drawn on your phone, shared only when you choose an app
 Save to Photos (which saves the picture to Pictures › Fitreya). A shared card is a freshly drawn picture without
 the original photo's location or camera details. A card's route map, which can show where the activity started
 (such as your home), is off unless you switch on "Route map" under "Show on the card" on the share screen;
-Fitreya remembers the choice. A card can include workouts and figures that came from Strava (a Strava workout's
+Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, date, distance, official time and pace, how it ended and
+"Official best" when it is one; your bib, ranks, place, category and the recording's figures are on it only when you switch them on for
+that card (they start off every time), and your name never is. A card can include workouts and figures that came from Strava (a Strava workout's
 card, a day card with a Strava workout on it, a figure Strava supplied): the share screen says so when it does,
 nothing is sent by Fitreya, only by you through the share sheet, and such a card carries the "Powered by Strava"
 logo. Strava's route is not drawn on a card in this version: a route map comes only from your phone's own recording or
