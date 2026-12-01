@@ -1,6 +1,6 @@
 # Fitreya privacy policy
 
-_Last updated: 30 November 2026_
+_Last updated: 1 December 2026_
 
 Fitreya is a food, workout and health-records tracker for iPhone and Android, free on the App Store and Google
 Play. **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
@@ -15,11 +15,10 @@ else. Only these leave your phone, and each is described in the sections below:
 - **Open Food Facts barcode lookups**: when you scan a product that isn't saved on your phone yet, its barcode
   number is sent to the Open Food Facts database (both apps).
 - **Map images**: to show a map, the phone downloads the map pictures for the area on screen, from Apple Maps on
-  iPhone and from OpenFreeMap on Android. Your route itself is not sent.
-- **The satellite court picture** (iPhone): while "Satellite court picture" is on for a tennis card, opening the share
-  screen asks Apple's map service for the satellite picture of the court's area. The request carries the map area only
-  (its centre and span, and the picture's size), never your track's points, the heat map or any figure; the heat map
-  and the court's lines are drawn on your phone, and Fitreya stores no picture.
+  iPhone and from OpenFreeMap on Android. A share card's route map and, since 1.7, its map background are asked for only
+  while their switches are on, and the request carries the map area only (its centre, span or zoom, and the picture's
+  size). Your route itself is not sent: it is drawn on your phone. Since 1.7 no card carries a satellite picture: a
+  tennis card's court is drawn on your phone, with no map and no place, and drawing it asks nothing of any service.
 - **Google ML Kit diagnostics** (Android only): Google's ML Kit software, used for reading photos, the scanners and
   on-device AI, sends Google diagnostic information about how these features run, such as the phone model, app
   version, a random installation identifier and timings. It contains none of your photos, text, food or health
@@ -55,7 +54,8 @@ below.
 |---|---|
 | Food log, targets, your foods and recipes, saved barcode products | In the app's storage on your iPhone |
 | Blood pressure, glucose, HbA1c, lipid and other test results you enter or import | In the app's storage on your iPhone |
-| Lab report files and photos you import | In the app's storage on your iPhone, with the results read from them |
+| Lab report files and photos you import, or (since 1.7) share into Fitreya and choose "Lab report" | Read on your phone; in the app's storage on your iPhone, with the results read from them |
+| Medicines you enter (since 1.7: name, strength, form, amount per dose, schedule, notes) and the doses you mark as taken or skipped | In the app's storage on your phone; nothing is sent, nothing is written to Apple Health or Health Connect, and they never enter your food's nutrient totals. Fitreya records what you take; it never suggests a dose |
 | Meal, label and barcode photos | Kept with the food entry they were used for, so you can see them later |
 | Your profile photo and name, if you add them | In the app's storage on your iPhone (the photo is saved small, 512 × 512); the photo shows on a share card only when you turn that on |
 | A photo you put behind a share card | Not stored: it is used to draw that one card and forgotten when you close the share screen |
@@ -83,7 +83,10 @@ backups are controlled by you and Apple.
 With your permission, Fitreya reads workouts (with their routes, laps and segments, and the running form,
 power and cadence an Apple Watch records), steps, flights climbed, heart rate, active energy, blood pressure and blood
 glucose from Apple Health. It writes the energy, protein, carbs, fat and fibre of meals you log, the blood
-pressure, pulse and glucose readings you enter, and (since 1.5) a Breath meditation session as mindful minutes. You can change or turn off these permissions at any time in
+pressure, pulse and glucose readings you enter, the workouts you record (on a ride or, since 1.7, a race, with the heart rate from
+the Bluetooth sensor you paired), and (since 1.5) a Breath meditation session as mindful minutes. When you change a saved lab report's
+date (since 1.7), the glucose readings Fitreya wrote for that report are written again with the new date and the old ones removed;
+nothing else in Apple Health is changed. You can change or turn off these permissions at any time in
 Settings › Apps › Health › Data Access & Devices › Fitreya, or from your profile in the Health app. Use
 Change Access to choose what Fitreya can read and write, or Turn Off All to stop it entirely. Health data is
 never used for advertising or shared with anyone.
@@ -94,7 +97,9 @@ Only while you record a run, walk, ride or hike, Fitreya uses your location to m
 climb, the iPhone's motion sensor (walking, running, cycling or still) to pause automatically when you stop, and
 its barometer to measure how much you climbed (floors).
 The route is saved to Apple Health with the workout. Nothing about your location or movement is sent anywhere
-by Fitreya. The map on the recording screen and on workout details is Apple Maps (MapKit), which loads map
+by Fitreya. While you record a ride or, since 1.7, a race (Race Mode), Fitreya reads the heart rate from a Bluetooth heart-rate
+sensor you paired in Settings › Workouts (a chest strap, or a watch broadcasting heart rate); nothing else is looked for, and the
+readings are saved with the workout to Apple Health only. The map on the recording screen and on workout details is Apple Maps (MapKit), which loads map
 images from Apple like the Maps app does.
 
 ## Share cards
@@ -110,17 +115,19 @@ Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, d
 that card (they start off every time), and your name never is. A card can include workouts and figures that came from Strava (a Strava workout's
 card, a day card with a Strava workout on it, a figure Strava supplied): the share screen says so when it does,
 nothing is sent by Fitreya, only by you through the share sheet, and such a card carries the "Powered by Strava"
-logo. A tennis card can carry a satellite picture of the court, which shows where you play: it is on unless you
-turn off "Satellite court picture" (with positions that came from Strava, only once you have answered that your
-Strava hides nothing). While it is on, opening the share screen asks Apple's map service for the satellite picture
-of the court's area; the request carries the map area only (its centre and span, and the picture's size), never
-your track's points, the heat map or any figure; the heat map and the court's lines are drawn on your phone, and
-Fitreya stores no picture. A Strava workout's route and court can be drawn on a card for the 7 days Fitreya holds
-them, by your answer to one question the first time such a card opens (for a route, when you turn "Route map" on),
-"Does your Strava hide the start and end of your activities?" (closing it saves nothing): hides nothing → the route
-and the satellite court as any other workout's; hides 200 m or more → the court drawing only, and the route without
-the same stretch at each end; hides the whole map, or an activity marked "Only You" on Strava → the court drawing
-only and no route. The answer is the setting "What Strava hides on your maps" under Settings › Strava. You can add a
+logo. A card's route map is a picture of the route's area from Apple's map service, asked for only while "Route map" is
+on; "Map background" (since 1.7, under it, off until you turn it on) puts that map behind the whole card, also from Apple's
+map service. Each request carries the map area only (its centre and span, and the picture's size), never your route's
+points or any figure: the route is drawn on your phone, and Fitreya stores no picture. Neither is ever used for a tennis
+session. **A tennis card's court** (since 1.7) is on the card only while "Court heat map" is on (off until you turn it
+on): the court and your positions as a heat map, drawn on your phone in the colour you choose. It has no map, no satellite
+picture and no place, and drawing it asks nothing of any service (until 1.6 a tennis card could carry a satellite picture of the court;
+no card does now). The court's name is on a card only if you switch on "Court on the card" for that share. A Strava
+workout's route can be drawn on a card for the 7 days Fitreya holds it, by your answer to one
+question asked when you turn "Route map" on for it, "Does your Strava hide the start and end of your activities?"
+(closing it saves nothing): hides nothing → the route as any other workout's; hides 200 m or more → the route without the
+same stretch at each end; hides the whole map, or an activity marked "Only You" on Strava → no route. A Strava tennis
+session's court is drawn like any other's. The answer is the setting "What Strava hides on your maps" under Settings › Strava. You can add a
 note of your own to a workout's or the day's card (how it felt, where, the weather): it is kept on this phone with
 that workout or day (a workout's note is deleted with the workout; a day's stays on this phone for 90 days, or until you clear it
 that day or delete the app), never written to Apple Health, never sent anywhere except on a card you share, and never given to the on-device AI. Photos are
@@ -143,9 +150,9 @@ for these features.
 
 Fitreya contacts only these services, and only when you use the feature:
 
-- **Apple's map service**, for the map pictures of the area on screen and, on a tennis share card while "Satellite
-  court picture" is on, the satellite picture of the court's area (see "What leaves your phone": the request carries
-  the map area only).
+- **Apple's map service**, for the map pictures of the area on screen (the satellite views in the app, such as a tennis
+  session's Satellite view, too, as before) and, on a share card, the route map and the map background while their
+  switches are on (see "What leaves your phone": the request carries the map area only).
 - **Open Food Facts** ([world.openfoodfacts.org](https://world.openfoodfacts.org)), when you scan a barcode
   that isn't saved on your phone yet. Only the barcode number is sent. As with any web request, their server
   sees your IP address; see the [Open Food Facts privacy policy](https://world.openfoodfacts.org/privacy).
@@ -185,13 +192,14 @@ their own computer, where they are kept to fix problems and are read with the he
 ## Fitreya for Android
 
 The Android app works like the iPhone app: what you enter (food log, targets, your foods and recipes, records and
-report files, sleep you log, your profile photo and name) and the activities it reads from Health Connect, Strava
+report files, sleep you log, the medicines you enter and the doses you mark (since 1.7), your profile photo and name) and the activities it reads from Health Connect, Strava
 or activity files you import stay in the app's own storage on your phone. There are
 no accounts and no Fitreya servers. Your lab results and report files stay on your phone; Fitreya never sends them
 to the developer or anyone else. A result leaves the phone only on a share card where you switch it on, or in
 Health Connect for the blood pressure and glucose readings Fitreya writes there. If Android's backup is turned on, the app's data can be included in your
-phone's backup to your Google account, which you and Google control; on Android this includes a race certificate or journal photo you keep
-and a lab report's original file (since 1.6 kept only with Data & storage › "Keep original report file" switched on). Races, race
+phone's backup to your Google account, which you and Google control. Since 1.7 the race certificates and journal photos you keep are
+left out of it (and out of a transfer to a new phone), as on the iPhone; a lab report's original file is included when you keep it
+(since 1.6 kept only with Data & storage › "Keep original report file" switched on). Races, race
 certificates, a race's journal and the races export work on Android as described in the table above (since 1.6); a backup or a spreadsheet
 leaves the phone only through Android's share sheet, by your choice.
 
@@ -207,7 +215,9 @@ Health Connect asks you. Fitreya reads Health Connect only while the app is open
 
 Fitreya writes to Health Connect what you log or record in it: the food (nutrition) and drinks (hydration) you
 log, workouts you record or log with their route, distance, active calories and climb (elevation gained), weight,
-blood pressure with its pulse (heart rate), blood glucose, sleep and mindfulness sessions.
+blood pressure with its pulse (heart rate), blood glucose, sleep and mindfulness sessions. When you change a saved lab
+report's date (since 1.7), the glucose readings Fitreya wrote for that report are written again with the new date; nothing
+else in Health Connect is changed. Race Mode on Android reads no heart rate and uses no Bluetooth.
 
 Health data from Health Connect stays on your phone. It is never sent to the developer or anyone else, never sold,
 and never used for advertising or for any purpose other than showing you your own data in Fitreya (a figure from it
@@ -229,7 +239,8 @@ time and doesn't send it anywhere.
 
 ### Maps
 
-Maps on the recording screen, on workout details and on share cards are drawn from OpenFreeMap
+Maps on the recording screen, on workout details and on share cards (a card's route map, and since 1.7 its map background,
+only while their switches are on) are drawn from OpenFreeMap
 ([openfreemap.org](https://openfreemap.org)), with map data © OpenStreetMap contributors. To show a map, the
 phone downloads the map pictures for the area on screen, so OpenFreeMap's servers see which area is shown and
 your IP address, as with any web request. Your route and other data are not sent.
@@ -260,14 +271,18 @@ Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, d
 that card (they start off every time), and your name never is. A card can include workouts and figures that came from Strava (a Strava workout's
 card, a day card with a Strava workout on it, a figure Strava supplied): the share screen says so when it does,
 nothing is sent by Fitreya, only by you through the share sheet, and such a card carries the "Powered by Strava"
-logo. Strava's route is not drawn on a card in this version: a route map comes only from your phone's own recording or
-your activity file. No data from Strava is ever given to the on-device AI. You can add a note of your own to a
+logo. Since 1.7 a Strava workout's route can be drawn on a card, as on the iPhone, only when the phone has no route of its
+own for it and by your answer to "Does your Strava hide the start and end of your activities?" (the setting "What Strava hides
+on your maps" under Settings › Strava): hides nothing → the route as any other; hides 200 m or more → the route without the same
+stretch at each end; hides the whole map, or "Only You" → no route. A tennis card's court (since 1.7) is on the card only while
+"Court heat map" is on (off until you turn it on): the court and your positions as a heat map, drawn on your phone in the colour you
+choose, with no map and no place, asking nothing of any service. No data from Strava is ever given to the on-device AI. You can add a note of your own to a
 workout's or the day's card (how it felt, where, the weather): it is kept in the app's own storage on this phone with
 that workout or day (a workout's note is deleted with the workout; a day's stays on this phone for 90 days, or until you clear it that
 day or delete the app), never written to Health Connect, never sent anywhere except on a card you share, and never given to the on-device AI.
 A workout's card has four layouts (Classic, Photo band, Route art and Corner); the three besides Classic draw your route's shape as a
-line without a map, from the route kept with the workout on your phone (your recording, your activity file, or the one read from
-Health Connect; never Strava's), and ask nothing of any map service.
+line, from the route kept with the workout on your phone (your recording, your activity file, the one read from Health Connect, or
+Strava's by the rule above), and ask nothing of any map service unless "Map background" is on.
 
 ### Internet requests
 
@@ -337,7 +352,7 @@ If this policy changes, the updated version will be posted on this page with a n
 ## Not medical advice
 
 Fitreya shows the numbers you enter or import and the reference ranges printed by your lab. It doesn't
-diagnose anything. Ask your doctor about your results.
+diagnose anything. Ask your doctor about your results. Fitreya records the medicines you take; it never suggests a dose.
 
 ## Contact
 
