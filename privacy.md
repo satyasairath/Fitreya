@@ -1,6 +1,6 @@
 # Fitreya privacy policy
 
-_Last updated: 1 December 2026_
+_Last updated: 2 December 2026_
 
 Fitreya is a food, workout and health-records tracker for iPhone and Android, free on the App Store and Google
 Play. **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
@@ -206,9 +206,10 @@ leaves the phone only through Android's share sheet, by your choice.
 ### Health Connect
 
 With your permission, Fitreya reads from Health Connect: steps, heart rate, exercise sessions with their
-distance, speed, power and cadence, active calories, weight, body fat, hydration, blood pressure, blood glucose,
+distance, speed and cadence, active calories, weight, hydration, blood pressure, blood glucose,
 resting heart rate, heart-rate variability, VO₂ max, sleep, respiratory rate, floors climbed and mindfulness
-sessions. If you also allow access to past data, it reads data older than 30 days, so it can show a year of
+sessions. Since 1.8 it no longer asks for or reads body fat or power. The app's screen "Health Connect and your privacy" (Settings ›
+Connections & data) lists each kind of data with its reason and where it shows. If you also allow access to past data, it reads data older than 30 days, so it can show a year of
 weight, VO₂ max and steps and two years of blood pressure and glucose readings; without it, those screens show a
 shorter history. Another app's workout route is read only when you tap "Load the route" for that workout and
 Health Connect asks you. Fitreya reads Health Connect only while the app is open.
@@ -264,7 +265,8 @@ If you download the Gemini Nano model (Settings › Privacy & app › On-device 
 
 Share cards are pictures drawn on your phone, shared only when you choose an app in Android's share sheet or tap
 Save to Photos (which saves the picture to Pictures › Fitreya). A shared card is a freshly drawn picture without
-the original photo's location or camera details. A card's route map, which can show where the activity started
+the original photo's location or camera details. Health figures (weight and BMI, blood pressure, glucose and lab values) appear on a
+card only when you switch them on; since 1.8 the Android day card has no body fat (Fitreya on Android no longer reads it). A card's route map, which can show where the activity started
 (such as your home), is off unless you switch on "Route map" under "Show on the card" on the share screen;
 Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, date, distance, official time and pace, how it ended and
 "Official best" when it is one; your bib, ranks, place, category and the recording's figures are on it only when you switch them on for
