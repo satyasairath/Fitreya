@@ -1,9 +1,9 @@
 # Fitreya privacy policy
 
-_Last updated: 2 December 2026_
+_Last updated: 3 December 2026_
 
-Fitreya is a food, workout and health-records tracker for iPhone and Android, free on the App Store and Google
-Play. **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
+Fitreya is a food and workout tracker for iPhone and Android, free on the App Store and Google Play; on the iPhone
+it also keeps health records (lab results, reports and medicines). **Everything you enter is stored only on your phone.** There are no accounts, no Fitreya servers, no analytics of our own, no advertising and no tracking. On
 Android, Google's ML Kit software inside the app sends Google some diagnostic information about how its
 features run; see [Fitreya for Android](#fitreya-for-android).
 
@@ -53,9 +53,9 @@ below.
 | What | Where it stays |
 |---|---|
 | Food log, targets, your foods and recipes, saved barcode products | In the app's storage on your iPhone |
-| Blood pressure, glucose, HbA1c, lipid and other test results you enter or import | In the app's storage on your iPhone |
-| Lab report files and photos you import, or (since 1.7) share into Fitreya and choose "Lab report" | Read on your phone; in the app's storage on your iPhone, with the results read from them |
-| Medicines you enter (since 1.7: name, strength, form, amount per dose, schedule, notes) and the doses you mark as taken or skipped | In the app's storage on your phone; nothing is sent, nothing is written to Apple Health or Health Connect, and they never enter your food's nutrient totals. Fitreya records what you take; it never suggests a dose |
+| Blood pressure, glucose, HbA1c, lipid and other test results you enter or import (iPhone only) | In the app's storage on your iPhone |
+| Lab report files and photos you import, or (since 1.7) share into Fitreya and choose "Lab report" (iPhone only) | Read on your phone; in the app's storage on your iPhone, with the results read from them |
+| Medicines you enter (iPhone only; since 1.7: name, strength, form, amount per dose, schedule, notes) and the doses you mark as taken or skipped | In the app's storage on your phone; nothing is sent, nothing is written to Apple Health or Health Connect, and they never enter your food's nutrient totals. Fitreya records what you take; it never suggests a dose |
 | Meal, label and barcode photos | Kept with the food entry they were used for, so you can see them later |
 | Your profile photo and name, if you add them | In the app's storage on your iPhone (the photo is saved small, 512 × 512); the photo shows on a share card only when you turn that on |
 | A photo you put behind a share card | Not stored: it is used to draw that one card and forgotten when you close the share screen |
@@ -191,34 +191,33 @@ their own computer, where they are kept to fix problems and are read with the he
 
 ## Fitreya for Android
 
-The Android app works like the iPhone app: what you enter (food log, targets, your foods and recipes, records and
-report files, sleep you log, the medicines you enter and the doses you mark (since 1.7), your profile photo and name) and the activities it reads from Health Connect, Strava
-or activity files you import stay in the app's own storage on your phone. There are
-no accounts and no Fitreya servers. Your lab results and report files stay on your phone; Fitreya never sends them
-to the developer or anyone else. A result leaves the phone only on a share card where you switch it on, or in
-Health Connect for the blood pressure and glucose readings Fitreya writes there. If Android's backup is turned on, the app's data can be included in your
-phone's backup to your Google account, which you and Google control. Since 1.7 the race certificates and journal photos you keep are
-left out of it (and out of a transfer to a new phone), as on the iPhone; a lab report's original file is included when you keep it
-(since 1.6 kept only with Data & storage › "Keep original report file" switched on). Races, race
+The Android app works like the iPhone app, without its health records: since 1.8 (33) Fitreya on Android has no Records
+tab, no lab results or reports and no Medicines, and it neither reads nor writes blood pressure or blood glucose (all of these
+are iPhone only). What you enter (food log, targets, your foods and recipes, supplements, sleep you log, your profile photo and name)
+and the activities it reads from Health Connect, Strava or activity files you import stay in the app's own storage on your phone.
+There are no accounts and no Fitreya servers. If you used Records or Medicines in Fitreya on Android before 1.8 (33), what they kept
+(results, reports and their files, medicines and doses) stays in the app's storage on your phone as it was, no longer shown and never
+sent anywhere; deleting the app deletes it. If Android's backup is turned on, the app's data can be included in your
+phone's backup to your Google account, which you and Google control; what Records and Medicines kept is part of it, and a restore
+(or a transfer to a new phone) brings it back, still not shown. Since 1.7 the race certificates and journal photos you keep are
+left out of it (and out of a transfer to a new phone), as on the iPhone. Races, race
 certificates, a race's journal and the races export work on Android as described in the table above (since 1.6); a backup or a spreadsheet
 leaves the phone only through Android's share sheet, by your choice.
 
 ### Health Connect
 
 With your permission, Fitreya reads from Health Connect: steps, heart rate, exercise sessions with their
-distance, speed and cadence, active calories, weight, hydration, blood pressure, blood glucose,
-resting heart rate, heart-rate variability, VO₂ max, sleep, respiratory rate, floors climbed and mindfulness
-sessions. Since 1.8 it no longer asks for or reads body fat or power. The app's screen "Health Connect and your privacy" (Settings ›
+distance, speed and cadence, active calories, weight, hydration, resting heart rate, heart-rate variability,
+VO₂ max, sleep, respiratory rate, floors climbed and mindfulness sessions. Since 1.8 it no longer asks for or reads body fat
+or power, and since 1.8 (33) blood pressure or blood glucose. The app's screen "Health Connect and your privacy" (Settings ›
 Connections & data) lists each kind of data with its reason and where it shows. If you also allow access to past data, it reads data older than 30 days, so it can show a year of
-weight, VO₂ max and steps and two years of blood pressure and glucose readings; without it, those screens show a
-shorter history. Another app's workout route is read only when you tap "Load the route" for that workout and
+weight, VO₂ max and steps; without it, those screens show a shorter history. Another app's workout route is read only when you tap "Load the route" for that workout and
 Health Connect asks you. Fitreya reads Health Connect only while the app is open.
 
 Fitreya writes to Health Connect what you log or record in it: the food (nutrition) and drinks (hydration) you
 log, workouts you record or log with their route, distance, active calories and climb (elevation gained), weight,
-blood pressure with its pulse (heart rate), blood glucose, sleep and mindfulness sessions. When you change a saved lab
-report's date (since 1.7), the glucose readings Fitreya wrote for that report are written again with the new date; nothing
-else in Health Connect is changed. Race Mode on Android reads no heart rate and uses no Bluetooth.
+sleep and mindfulness sessions. Since 1.8 (33) it no longer writes blood pressure, its pulse (heart rate) or blood glucose;
+readings it wrote before stay in Health Connect until you delete them there. Race Mode on Android reads no heart rate and uses no Bluetooth.
 
 Health data from Health Connect stays on your phone. It is never sent to the developer or anyone else, never sold,
 and never used for advertising or for any purpose other than showing you your own data in Fitreya (a figure from it
@@ -248,7 +247,7 @@ your IP address, as with any web request. Your route and other data are not sent
 
 ### Photos, scanners and on-device AI (Google ML Kit)
 
-Reading text from photos (nutrition labels, recipes, lab reports, race certificates since 1.6), the document scanner, the barcode
+Reading text from photos (nutrition labels, recipes and, since 1.6, race certificates), the document scanner, the barcode
 scanner and, on phones that have Gemini Nano, reading a typed meal or a certificate's event name, all run on your phone: the photos, the text and the results
 stay on the phone. The camera is used through your phone's camera app or Google's document scanner, and photos
 through Android's photo picker, which gives Fitreya only the photos you choose.
@@ -265,8 +264,9 @@ If you download the Gemini Nano model (Settings › Privacy & app › On-device 
 
 Share cards are pictures drawn on your phone, shared only when you choose an app in Android's share sheet or tap
 Save to Photos (which saves the picture to Pictures › Fitreya). A shared card is a freshly drawn picture without
-the original photo's location or camera details. Health figures (weight and BMI, blood pressure, glucose and lab values) appear on a
-card only when you switch them on; since 1.8 the Android day card has no body fat (Fitreya on Android no longer reads it). A card's route map, which can show where the activity started
+the original photo's location or camera details. Health figures (weight and BMI) appear on a card only when you switch them on;
+since 1.8 the Android day card has no body fat (Fitreya on Android no longer reads it), and since 1.8 (33) no blood pressure,
+glucose or lab values. A card's route map, which can show where the activity started
 (such as your home), is off unless you switch on "Route map" under "Show on the card" on the share screen;
 Fitreya remembers the choice. A race's card (since 1.6) shows the race's name, date, distance, official time and pace, how it ended and
 "Official best" when it is one; your bib, ranks, place, category and the recording's figures are on it only when you switch them on for
@@ -353,8 +353,9 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Not medical advice
 
-Fitreya shows the numbers you enter or import and the reference ranges printed by your lab. It doesn't
-diagnose anything. Ask your doctor about your results. Fitreya records the medicines you take; it never suggests a dose.
+On the iPhone, Fitreya shows the lab results you enter or import and the reference ranges printed by your lab. It doesn't
+diagnose anything. Ask your doctor about your results. Fitreya on the iPhone records the medicines you take; it never suggests a
+dose. On both phones, supplements and nutrients are compared only with published reference intakes.
 
 ## Contact
 
